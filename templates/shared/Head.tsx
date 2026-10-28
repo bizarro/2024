@@ -10,7 +10,7 @@ export default function Head() {
 
       <title>Luis Bizarro - Creative Technologist</title>
 
-      <link rel="canonical" href="https://bizar.ro/" />
+      <link rel="canonical" href="https://2024.bizar.ro/" />
 
       <link
         rel="preload"
@@ -22,7 +22,7 @@ export default function Head() {
 
       <meta
         name="description"
-        content="Creative Technologist with focus on real-time 3D experiences using WebGPU and WebGL. Awwwards Independent of The Year 2021."
+        content="Creative Technologist with focus on real-time 3D experiences using WebGL. Awwwards Independent of The Year 2021."
       />
 
       <meta property="og:type" content="website" />
@@ -31,10 +31,10 @@ export default function Head() {
 
       <meta
         property="og:description"
-        content="Creative Technologist with focus on real-time 3D experiences using WebGPU and WebGL. Awwwards Independent of The Year 2021."
+        content="Creative Technologist with focus on real-time 3D experiences using WebGL. Awwwards Independent of The Year 2021."
       />
 
-      <meta property="og:image" content="https://bizar.ro/shared/share.jpg" />
+      <meta property="og:image" content="https://2024.bizar.ro/shared/share.jpg" />
 
       <meta name="twitter:card" content="summary_large_image" />
 
@@ -42,10 +42,10 @@ export default function Head() {
 
       <meta
         name="twitter:description"
-        content="Creative Technologist with focus on real-time 3D experiences using WebGPU and WebGL. Awwwards Independent of The Year 2021."
+        content="Creative Technologist with focus on real-time 3D experiences using WebGL. Awwwards Independent of The Year 2021."
       />
 
-      <meta name="twitter:image" content="https://bizar.ro/shared/share.jpg" />
+      <meta name="twitter:image" content="https://2024.bizar.ro/shared/share.jpg" />
 
       {!isDev && <style dangerouslySetInnerHTML={{ __html: styles }}></style>}
 
